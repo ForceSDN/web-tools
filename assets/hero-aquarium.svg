@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 280">
+  <defs>
+    <linearGradient id="front-water" x2="0" y2="1">
+      <stop stop-color="#247f9a" stop-opacity=".26"/>
+      <stop offset=".6" stop-color="#0a5978" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#06283a" stop-opacity=".43"/>
+    </linearGradient>
+    <linearGradient id="side-water" x2="1" y2="1">
+      <stop stop-color="#28647d" stop-opacity=".66"/>
+      <stop offset="1" stop-color="#0b344b" stop-opacity=".80"/>
+    </linearGradient>
+    <linearGradient id="surface" x2="0" y2="1">
+      <stop stop-color="#4fc2cd" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#68dcdd" stop-opacity=".46"/>
+    </linearGradient>
+    <linearGradient id="gravel" x2="0" y2="1">
+      <stop stop-color="#365a60"/>
+      <stop offset="1" stop-color="#19353f"/>
+    </linearGradient>
+    <linearGradient id="burrow-depth" x2="1" y2="0">
+      <stop stop-color="#19323a"/>
+      <stop offset=".55" stop-color="#0c2029"/>
+      <stop offset="1" stop-color="#060e17"/>
+    </linearGradient>
+    <linearGradient id="burrow-rock" x2=".38" y2="1">
+      <stop stop-color="#546b6f"/>
+      <stop offset=".48" stop-color="#344d54"/>
+      <stop offset="1" stop-color="#192d36"/>
+    </linearGradient>
+    <linearGradient id="housing" x2="0" y2="1">
+      <stop stop-color="#294351"/>
+      <stop offset="1" stop-color="#122733"/>
+    </linearGradient>
+    <radialGradient id="lamp-pool" cx=".5" cy="0" r="1">
+      <stop stop-color="#acfff0" stop-opacity=".46"/>
+      <stop offset=".42" stop-color="#62f2e0" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#44cbd0" stop-opacity=".09"/>
+    </radialGradient>
+    <radialGradient id="floor-shadow">
+      <stop stop-color="#020910" stop-opacity=".68"/>
+      <stop offset="1" stop-color="#020910" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g id="tank">
+    <ellipse cx="216" cy="262" rx="214" ry="18" fill="url(#floor-shadow)"/>
+    <path d="M24 81 62 49h346v170l-38 31H24Z" fill="#1b5973" fill-opacity=".13" stroke="#416b7e" stroke-opacity=".64"/>
+    <path d="M370 88 408 56v163l-38 31Z" fill="url(#side-water)"/>
+    <path d="M24 87h346v163H24Z" fill="url(#front-water)"/>
+    <path d="M24 88 62 56h346l-38 32Z" fill="url(#surface)"/>
+    <path d="M39 84h323m-305-7h79m23 0h87m-177-8h246m18 0h49" fill="none" stroke="#9df8f1" stroke-opacity=".28" stroke-linecap="round"/>
+    <path d="M62 49h346m-346 0L24 81m346 0 38-32" fill="none" stroke="#78bbcc" stroke-opacity=".63"/>
+    <path d="M24 232c43-11 81-6 120-2 49 6 95-6 145-4 30 1 55 7 81 4v20H24Z" fill="url(#gravel)"/>
+    <path d="m370 230 38-22v11l-38 31Z" fill="#25414b"/>
+    <g fill="#93a698" fill-opacity=".47">
+      <ellipse cx="61" cy="238" rx="12" ry="3"/><ellipse cx="83" cy="234" rx="6" ry="2"/>
+      <ellipse cx="133" cy="240" rx="5" ry="2"/><ellipse cx="156" cy="235" rx="8" ry="2"/>
+      <ellipse cx="250" cy="237" rx="9" ry="3"/><ellipse cx="279" cy="232" rx="5" ry="2"/>
+      <ellipse cx="317" cy="239" rx="15" ry="3"/><ellipse cx="344" cy="234" rx="7" ry="2"/>
+    </g>
+    <g fill="none" stroke-linecap="round">
+      <path d="M62 232c8-24-9-32-8-59m9 58c-1-23 14-28 11-46m-14 47c-7-12-20-13-20-32m25 30c9-5 14-12 16-20" stroke="#3a9d8d" stroke-width="3.2" stroke-opacity=".8"/>
+      <path transform="translate(-80 0)" d="M324 230c-8-23 11-31 12-63m-9 65c5-14 18-17 22-35m-26 34c-9-11-12-18-10-31m14 31c13-5 22-13 25-20" stroke="#47b4a0" stroke-width="2.6" stroke-opacity=".64"/>
+      <path d="M383 219c-1-17 9-23 10-41m-9 40c7-8 9-12 11-22" stroke="#4d9e96" stroke-width="2.2" stroke-opacity=".48"/>
+    </g>
+    <path d="M33 96h9l-8 115h-3Zm17 0h4l-3 72h-3Zm326-8 5-5v112l-5 7Z" fill="#9befff" fill-opacity=".13"/>
+    <path d="M24 81h346v169H24Zm346 0 38-32v170l-38 31" fill="none" stroke="#6fa6b9" stroke-opacity=".88" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M28 93v146m338-143v147m38-182v153" fill="none" stroke="#c2f6ff" stroke-opacity=".29" stroke-linecap="round"/>
+    <path d="M20 247h354v12H20Z" fill="#172f3d" stroke="#496b7b"/>
+    <path d="m374 247 38-31v11l-38 32Z" fill="#0d222e" stroke="#385565"/>
+    <path d="M24 249h345" stroke="#83a9b4" stroke-opacity=".34"/>
+  </g>
+
+  <path id="pike-tunnel" d="M280 240v-14c7-18 19-27 33-27 14 0 23 16 24 41Z" fill="url(#burrow-depth)"/>
+
+  <g id="pike-hideout">
+    <path d="M326 206c7 6 10 19 12 34h-14c4-12 5-26 2-34Z" fill="#08151e"/>
+    <path d="M280 229c7-27 23-39 42-45l20 5 18 15 11 36h-34c-1-25-10-41-24-41-14 0-26 9-33 30Z" fill="url(#burrow-rock)" stroke="#54757c" stroke-linejoin="round"/>
+    <path d="m290 210 13-17 19-9 11 10-10 8q-14-9-33 8Zm43-16 9-5 18 15-12 12-12-6Zm15 22 12-12 11 36h-14Z" fill="#3b5357"/>
+    <path d="M280 240q25 3 57 0m-39-38 12-8 11-2m26 41 8-11 9 4" fill="none" stroke="#74908a" stroke-opacity=".45" stroke-linecap="round"/>
+    <ellipse cx="277" cy="241" rx="7" ry="2.2" fill="#4a6563"/>
+    <ellipse cx="351" cy="240" rx="12" ry="3" fill="#4a6563"/>
+  </g>
+
+  <g id="water-shade">
+    <path d="M24 87h346l38-31v163l-38 31H24Z" fill="#010b15"/>
+  </g>
+
+  <g id="lamp-glow">
+    <path d="M24 88h346v161H24Z" fill="url(#lamp-pool)"/>
+    <path d="M24 88 62 56h346l-38 32Z" fill="#a5fff1" fill-opacity=".12"/>
+    <path d="m370 88 38-32v163l-38 31Z" fill="#6cf3eb" fill-opacity=".10"/>
+    <path d="M31 89h332" stroke="#6ff7e8" stroke-width="4" stroke-opacity=".16" stroke-linecap="round"/>
+  </g>
+
+  <g id="lid">
+    <path d="M18 79 59 46h354l-41 33Z" fill="url(#housing)" stroke="#608597" stroke-linejoin="round"/>
+    <path d="m24 76 37-27h345l-36 27Z" fill="#25414e" stroke="#7b9ead" stroke-opacity=".42"/>
+    <path d="M18 79h354v8H18Z" fill="#152b37" stroke="#4c6e7e"/>
+    <path d="m372 79 41-33v8l-41 33Z" fill="#10242f" stroke="#486878"/>
+    <path d="M73 58h315M59 68h316" stroke="#9ebfcc" stroke-opacity=".18" stroke-linecap="round"/>
+    <path d="M172 75h57" stroke="#0b1e29" stroke-width="4" stroke-linecap="round"/>
+    <path d="M65 84h259" stroke="#0d1d26" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <g id="lamp-strip">
+    <path d="M66 84h257" stroke="#47e3d7" stroke-width="5" stroke-opacity=".48" stroke-linecap="round"/>
+    <path d="M66 84h257" stroke="#c4fff6" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+
+  <g id="hinges" fill="#4d6d7c" stroke="#8eacb7" stroke-opacity=".66">
+    <rect x="69" y="44" width="25" height="5" rx="2"/>
+    <rect x="372" y="44" width="25" height="5" rx="2"/>
+  </g>
+</svg>
